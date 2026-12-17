@@ -10,7 +10,7 @@ featured:
     model: https://huggingface.co/xiabs/DreamOmni2
 
   - title: "DreamOmni3: Scribble-based Editing and Generation"
-    venue: arXiv 2025 · revised 2026
+    venue: arXiv 2025
     authors: Bin Xia, Bohao Peng, Jiyang Liu, Sitong Wu, Jingyao Li, Junjia Huang, Xu Zhao, Yitong Wang, Ruihang Chu, Bei Yu, Jiaya Jia
     image: dreamomni3.jpg
     alt: "Before-and-after examples of edits guided by sketches and colored marks."
