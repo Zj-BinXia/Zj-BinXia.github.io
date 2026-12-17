@@ -28,7 +28,6 @@ My research focuses on generative models and large language models, particularly
 - **2026.12** The [DesignX project page](https://zj-binxia.github.io/designx-project-page/) is live with design examples and editable PowerPoint templates.
 - **2026.12** Our NeurIPS paper [Fast-RL](https://neurips.cc/virtual/2026/poster/148369) speeds up reinforcement learning for reasoning models.
 - **2026.09** Our ECCV papers cover [personalized speech](https://arxiv.org/abs/2509.25131), [long video understanding](https://arxiv.org/abs/2606.27922), and [multimodal world models](https://arxiv.org/abs/2605.01896).
-- **2026.08** We released the [DreamOmni3 project page](https://zj-binxia.github.io/DreamOmni3-projectpage/) and [benchmark](https://huggingface.co/datasets/xiabs/DreamOmni3Bench) for scribble-based image editing and generation.
 - **2026.07** Our papers on [self-reflection](https://proceedings.mlr.press/v306/wu26az.html) and [token rewards](https://aclanthology.org/2026.acl-long.2210/) appeared at ICML and ACL, respectively.
 - **2026.06** Four papers appeared at CVPR 2026. [DreamOmni2](https://pbihao.github.io/projects/DreamOmni2/index.html) and [DreamShot](https://arxiv.org/abs/2604.17195) were selected as **Highlights**.
 
@@ -36,7 +35,8 @@ My research focuses on generative models and large language models, particularly
 <summary>Earlier news</summary>
 
 - **2026.04** [FastMix](https://proceedings.iclr.cc/paper_files/paper/2026/hash/01d845baaa31b1043e5f280592d57dc4-Abstract-Conference.html) appeared at ICLR 2026.
-- **2025.12** We introduced [DreamOmni3](https://arxiv.org/abs/2512.22525). [Wan-Move](https://wan-move.github.io/) and [Jenga](https://julianjuaner.github.io/projects/jenga/index.html) appeared at NeurIPS 2025.
+- **2025.12** [Wan-Move](https://wan-move.github.io/) and [Jenga](https://julianjuaner.github.io/projects/jenga/index.html) appeared at NeurIPS 2025.
+- **2025.11** We introduced [DreamOmni3](https://arxiv.org/abs/2512.22525) for scribble-based image editing and generation. [Project page](https://zj-binxia.github.io/DreamOmni3-projectpage/) · [Benchmark](https://huggingface.co/datasets/xiabs/DreamOmni3Bench)
 - **2025.10** We released [DreamOmni2](https://github.com/JIA-Lab-research/DreamOmni2). [MagicMirror](https://julianjuaner.github.io/projects/MagicMirror/index.html) appeared at ICCV 2025.
 - **2025.08** We introduced [DreamVE](https://arxiv.org/abs/2508.06080) for instruction-based image and video editing.
 - **2025.07** [GRADEO](https://proceedings.mlr.press/v267/mou25a.html) appeared at ICML 2025.
