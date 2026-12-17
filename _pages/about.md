@@ -29,7 +29,7 @@ My research focuses on generative models and large language models, particularly
 - **2026.09** 1 paper was accepted at NeurIPS 2026.
 - **2026.06** 3 papers were accepted at ECCV 2026.
 - **2026.04** 1 paper was accepted at ICML 2026 and 1 at ACL 2026.
-- **2026.02** 4 papers were accepted at CVPR 2026, including 2 Highlights.
+- **2026.02** CVPR 2026 accepted 4 of our papers. [DreamOmni2](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html) was one of our 2 **Highlights**.
 - **2026.01** 1 paper was accepted at ICLR 2026.
 - **2025.11** We introduced [DreamOmni3](https://arxiv.org/abs/2512.22525) for scribble-based image editing and generation. [Project page](https://zj-binxia.github.io/DreamOmni3-projectpage/) · [Benchmark](https://huggingface.co/datasets/xiabs/DreamOmni3Bench)
 - **2025.10** We released [DreamOmni2](https://github.com/JIA-Lab-research/DreamOmni2) for multimodal image editing and generation.
@@ -41,7 +41,7 @@ My research focuses on generative models and large language models, particularly
 
 - **2025.06** 1 paper was accepted at ICCV 2025.
 - **2025.05** 1 paper was accepted at ICML 2025.
-- **2025.02** 1 paper was accepted at CVPR 2025.
+- **2025.02** [DreamOmni](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_DreamOmni_Unified_Image_Generation_and_Editing_CVPR_2025_paper.html) was accepted at CVPR 2025.
 - **2025.01** 1 paper was published in IEEE TCSVT.
 - **2024.12** 1 paper was accepted at AAAI 2025.
 - **2024.12** We released [DreamOmni](https://zj-binxia.github.io/DreamOmni-ProjectPage/), a unified image generation and editing model.
@@ -50,11 +50,11 @@ My research focuses on generative models and large language models, particularly
 - **2023.11** We released [LLMGA](https://github.com/dvlab-research/LLMGA), a multimodal large language model for image generation.
 - **2023.10** We released [DiffI2I](https://arxiv.org/pdf/2308.13767).
 - **2023.09** 1 paper was accepted at NeurIPS 2023 (Spotlight).
-- **2023.07** 1 paper was accepted at ICCV 2023.
-- **2023.06** 1 paper was accepted by TIP.
-- **2023.02** 1 paper was accepted at CVPR 2023.
-- **2023.01** 2 papers were accepted at ICLR 2023.
-- **2021.12** 2 papers were accepted at AAAI 2022.
+- **2023.07** [DiffIR](https://arxiv.org/abs/2303.09472) was accepted at ICCV 2023.
+- **2023.06** [MRDA](https://arxiv.org/abs/2207.13963) was accepted by IEEE TIP.
+- **2023.02** [SSL](https://arxiv.org/abs/2206.07687) was accepted at CVPR 2023.
+- **2023.01** [BBCU](https://arxiv.org/abs/2210.00405) and [KDSR](https://arxiv.org/abs/2211.16928) were accepted at ICLR 2023.
+- **2021.12** [AMSA](https://arxiv.org/abs/2201.04358) and [ENLCA](https://arxiv.org/abs/2201.03794) were accepted at AAAI 2022.
 
 </details>
 
@@ -154,7 +154,7 @@ My research focuses on generative models and large language models, particularly
 
 
 <!-- MRDA -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP2022</div><img src='images/MRDA-tip2022.png' alt="sym" width="70%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2023</div><img src='images/MRDA-tip2022.png' alt="sym" width="70%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Meta-learning based degradation representation for blind super-resolution](https://arxiv.org/pdf/2207.13963.pdf)
