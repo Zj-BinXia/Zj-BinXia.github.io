@@ -17,37 +17,61 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a 2nd year PhD student in the Department of Computer Science and Engineering, Chinese University of Hong Kong, advised by Prof. [Jiaya Jia](https://scholar.google.com/citations?user=XPAkzTEAAAAJ). Previously, I received my master degree from Tsinghua University in 2023, advised by Prof. Wenming Yang. During my study in Tsinghua University, I spent a good time with prof. [Yapeng Tian](https://scholar.google.com/citations?user=lxCqdpoAAAAJ), prof. [Yulun Zhang](https://scholar.google.com/citations?user=ORmLjWoAAAAJ), prof. [Radu Timofte](https://scholar.google.com/citations?user=u3MwH5kAAAAJ), and prof. [Luc Van Gool](https://scholar.google.com/citations?user=TwMib_QAAAAJ). Before that, I obtained my B.E degree from Xidian University in 2020. 
+I am a PhD student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Jiaya Jia](https://scholar.google.com/citations?user=XPAkzTEAAAAJ). I received my master's degree from Tsinghua University in 2023 under the supervision of Prof. Wenming Yang. At Tsinghua, I also worked with [Yapeng Tian](https://scholar.google.com/citations?user=lxCqdpoAAAAJ), [Yulun Zhang](https://scholar.google.com/citations?user=ORmLjWoAAAAJ), [Radu Timofte](https://scholar.google.com/citations?user=u3MwH5kAAAAJ), and [Luc Van Gool](https://scholar.google.com/citations?user=TwMib_QAAAAJ). I received my B.E. from Xidian University in 2020.
 
-Recently, my research interests focus on generative models and LLM. Previously, I focused on low-level vision and model compression.
+My research focuses on generative models and large language models, particularly image and video generation and editing. My earlier work focused on low-level vision and model compression.
 
 <span class='anchor' id='-news'></span>
 
 # News
-- **2025.03**	[DreamOmni](https://zj-binxia.github.io/DreamOmni-ProjectPage/) is accepted by CVPR2025.
-- **2024.12**	We release DreamOmni, a unified image generation and editing model ([DreamOmni](https://zj-binxia.github.io/DreamOmni-ProjectPage/)).
-- **2024.11**	[DiffI2I](https://arxiv.org/pdf/2308.13767) is accepted by TPAMI.
-- **2024.07**	[LLMGA](https://github.com/dvlab-research/LLMGA) is accepted by ECCV 2024 Oral.
-- **2023.11**	We release Multimodal Large Language Model based Generation Assistant ([LLMGA](https://github.com/dvlab-research/LLMGA)).
-- **2023.09**	1 paper is accepted by NeurIPS 2023 (Soptlight).
-- **2023.10**	We release [DiffI2I](https://arxiv.org/pdf/2308.13767).
-- **2023.07**	1 paper is accepted by ICCV 2023.
-- **2023.06**	1 paper is accepted by TIP.
-- **2023.02**	1 paper is accepted by CVPR 2023.
-- **2023.01**	2 papers are accepted by ICLR 2023.
-- **2021.12**	2 papers are accepted by AAAI 2022.
+- **2026.12** I will serve as an **Area Chair** for [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027).
+- **2026.12** The [DesignX project page](https://zj-binxia.github.io/designx-project-page/) is live with design examples and editable PowerPoint templates.
+- **2026.12** Our NeurIPS paper [Fast-RL](https://neurips.cc/virtual/2026/poster/148369) speeds up reinforcement learning for reasoning models.
+- **2026.09** Our ECCV papers cover [personalized speech](https://arxiv.org/abs/2509.25131), [long video understanding](https://arxiv.org/abs/2606.27922), and [multimodal world models](https://arxiv.org/abs/2605.01896).
+- **2026.08** We released the [DreamOmni3 project page](https://zj-binxia.github.io/DreamOmni3-projectpage/) and [benchmark](https://huggingface.co/datasets/xiabs/DreamOmni3Bench) for scribble-based image editing and generation.
+- **2026.07** Our papers on [self-reflection](https://proceedings.mlr.press/v306/wu26az.html) and [token rewards](https://aclanthology.org/2026.acl-long.2210/) appeared at ICML and ACL, respectively.
+- **2026.06** Four papers appeared at CVPR 2026. [DreamOmni2](https://pbihao.github.io/projects/DreamOmni2/index.html) and [DreamShot](https://arxiv.org/abs/2604.17195) were selected as **Highlights**.
+
+<details class="earlier-news" markdown="1">
+<summary>Earlier news</summary>
+
+- **2026.04** [FastMix](https://proceedings.iclr.cc/paper_files/paper/2026/hash/01d845baaa31b1043e5f280592d57dc4-Abstract-Conference.html) appeared at ICLR 2026.
+- **2025.12** We introduced [DreamOmni3](https://arxiv.org/abs/2512.22525). [Wan-Move](https://wan-move.github.io/) and [Jenga](https://julianjuaner.github.io/projects/jenga/index.html) appeared at NeurIPS 2025.
+- **2025.10** We released [DreamOmni2](https://github.com/JIA-Lab-research/DreamOmni2). [MagicMirror](https://julianjuaner.github.io/projects/MagicMirror/index.html) appeared at ICCV 2025.
+- **2025.08** We introduced [DreamVE](https://arxiv.org/abs/2508.06080) for instruction-based image and video editing.
+- **2025.07** [GRADEO](https://proceedings.mlr.press/v267/mou25a.html) appeared at ICML 2025.
+- **2025.03** [DreamOmni](https://zj-binxia.github.io/DreamOmni-ProjectPage/) was accepted at CVPR 2025.
+- **2024.12** We released [DreamOmni](https://zj-binxia.github.io/DreamOmni-ProjectPage/), a unified image generation and editing model.
+- **2024.11** [DiffI2I](https://arxiv.org/pdf/2308.13767) was accepted by TPAMI.
+- **2024.07** [LLMGA](https://github.com/dvlab-research/LLMGA) was selected for an oral presentation at ECCV 2024.
+- **2023.11** We released [LLMGA](https://github.com/dvlab-research/LLMGA), a multimodal large language model for image generation.
+- **2023.10** We released [DiffI2I](https://arxiv.org/pdf/2308.13767).
+- **2023.09** One paper was accepted at NeurIPS 2023 (Spotlight).
+- **2023.07** One paper was accepted at ICCV 2023.
+- **2023.06** One paper was accepted by TIP.
+- **2023.02** One paper was accepted at CVPR 2023.
+- **2023.01** Two papers were accepted at ICLR 2023.
+- **2021.12** Two papers were accepted at AAAI 2022.
+
+</details>
 
 <span class='anchor' id='-publications'></span>
 
-# Publications 
+# Publications
+
+[More papers from 2025–2026](#more-papers) · [Google Scholar](https://scholar.google.com/citations?user=rh2fID8AAAAJ&sortby=pubdate)
+
+{% include recent-papers.html %}
+
+## Earlier work
 
 <!-- DiffI2I -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/diffi2i-arxiv2023.png' alt="sym" width="70%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2025</div><img src='images/diffi2i-arxiv2023.png' alt="sym" width="70%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DiffI2I: Efficient Diffusion Model for Image-to-Image Translation](https://arxiv.org/pdf/2308.13767)
 
-**Bin Xia**, Yulun Zhang, Shiyin Wang, Yitong Wang, Xinglong Wu, Yapeng Tian, Wenming Yang, Radu Timotfe, Luc Van Gool
+**Bin Xia**, Yulun Zhang, Shiyin Wang, Yitong Wang, Xinglong Wu, Yapeng Tian, Wenming Yang, Radu Timofte, Luc Van Gool
 
 [**[Paper]**](https://arxiv.org/pdf/2308.13767)&nbsp;
 [**[Code]**](https://github.com/Zj-BinXia/DiffIR)
@@ -201,6 +225,8 @@ Zheng Chen, Yulun Zhang, Ding Liu, **Bin Xia**, Jinjin Gu, Linghe Kong, and Xin 
 <span class='anchor' id='-services'></span>
 
 # Services
+
+**Area Chair**: [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027)
 
 **Conference Reviewer**: CVPR, ICLR, ICCV, NeurIPS, AAAI, WACV
 
