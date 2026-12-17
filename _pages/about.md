@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a PhD student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Jiaya Jia](https://scholar.google.com/citations?user=XPAkzTEAAAAJ). I received my master's degree from Tsinghua University in 2023 under the supervision of Prof. Wenming Yang. At Tsinghua, I also worked with [Yapeng Tian](https://scholar.google.com/citations?user=lxCqdpoAAAAJ), [Yulun Zhang](https://scholar.google.com/citations?user=ORmLjWoAAAAJ), [Radu Timofte](https://scholar.google.com/citations?user=u3MwH5kAAAAJ), and [Luc Van Gool](https://scholar.google.com/citations?user=TwMib_QAAAAJ). I received my B.E. from Xidian University in 2020.
+I am a final-year PhD student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Jiaya Jia](https://scholar.google.com/citations?user=XPAkzTEAAAAJ). I received my master's degree from Tsinghua University in 2023 under the supervision of Prof. Wenming Yang. At Tsinghua, I also worked with [Yapeng Tian](https://scholar.google.com/citations?user=lxCqdpoAAAAJ), [Yulun Zhang](https://scholar.google.com/citations?user=ORmLjWoAAAAJ), [Radu Timofte](https://scholar.google.com/citations?user=u3MwH5kAAAAJ), and [Luc Van Gool](https://scholar.google.com/citations?user=TwMib_QAAAAJ). I received my B.E. from Xidian University in 2020.
 
 My research focuses on generative models and large language models, particularly image and video generation and editing. My earlier work focused on low-level vision and model compression.
 
