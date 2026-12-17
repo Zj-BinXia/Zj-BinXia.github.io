@@ -24,8 +24,8 @@ My research focuses on generative models and large language models, particularly
 <span class='anchor' id='-news'></span>
 
 # News
-- **2026.12** I will serve as an **Area Chair** for [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027).
 - **2026.12** I will serve as an **Area Chair** for [ICCV 2027](https://iccv.thecvf.com/Conferences/2027).
+- **2026.12** I will serve as an **Area Chair** for [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027).
 - **2026.12** The [DesignX project page](https://zj-binxia.github.io/designx-project-page/) is live with design examples and editable PowerPoint templates.
 - **2026.09** 1 paper was accepted at NeurIPS 2026.
 - **2026.06** 3 papers were accepted at ECCV 2026.
@@ -211,9 +211,9 @@ My research focuses on generative models and large language models, particularly
 
 # Services
 
-**Area Chair**: [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027)
-
 **Area Chair**: [ICCV 2027](https://iccv.thecvf.com/Conferences/2027)
+
+**Area Chair**: [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027)
 
 **Conference Reviewer**: CVPR, ICLR, ICCV, NeurIPS, AAAI, WACV
 
