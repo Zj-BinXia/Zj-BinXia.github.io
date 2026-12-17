@@ -1,37 +1,21 @@
-{% for paper in site.data.recent_papers.featured %}
-<div class="paper-box recent-paper">
+{% for paper in site.data.recent_papers %}
+<div class="paper-box">
   <div class="paper-box-image">
-    <img src="images/{{ paper.image }}" alt="{{ paper.alt | escape }}" loading="lazy">
+    <div>
+      <div class="badge">{{ paper.venue }}</div>
+      <img src="images/{{ paper.image }}" alt="{{ paper.alt | escape }}" loading="lazy">
+    </div>
   </div>
   <div class="paper-box-text">
-    <span class="badge">{{ paper.venue }}</span>
     <p><a href="{{ paper.paper }}">{{ paper.title | escape }}</a></p>
     <p>{{ paper.authors | escape | replace: 'Bin Xia', '<strong>Bin Xia</strong>' }}</p>
-    <p class="paper-links">
-      <a href="{{ paper.paper }}">[Paper]</a>
-      {% if paper.project %}<a href="{{ paper.project }}">[Project]</a>{% endif %}
-      {% if paper.code %}<a href="{{ paper.code }}">[Code]</a>{% endif %}
-      {% if paper.model %}<a href="{{ paper.model }}">[Model]</a>{% endif %}
-      {% if paper.benchmark %}<a href="{{ paper.benchmark }}">[Benchmark]</a>{% endif %}
+    <p>
+      <a href="{{ paper.paper }}"><strong>[Paper]</strong></a>
+      {% if paper.project %}&nbsp; <a href="{{ paper.project }}"><strong>[Project]</strong></a>{% endif %}
+      {% if paper.code %}&nbsp; <a href="{{ paper.code }}"><strong>[Code]</strong></a>{% endif %}
+      {% if paper.model %}&nbsp; <a href="{{ paper.model }}"><strong>[Model]</strong></a>{% endif %}
+      {% if paper.benchmark %}&nbsp; <a href="{{ paper.benchmark }}"><strong>[Benchmark]</strong></a>{% endif %}
     </p>
   </div>
 </div>
 {% endfor %}
-
-<div id="more-papers">
-  {% for group in site.data.recent_papers.groups %}
-  <details class="paper-list">
-    <summary>{{ group.label }} ({{ group.papers.size }})</summary>
-    <ul>
-      {% for paper in group.papers %}
-      <li>
-        <strong>{{ paper.venue }}</strong> · <a href="{{ paper.paper }}">{{ paper.title | escape }}</a>
-        {% if paper.project %}<a href="{{ paper.project }}">[Project]</a>{% endif %}
-        {% if paper.code %}<a href="{{ paper.code }}">[Code]</a>{% endif %}
-        <div class="paper-authors">{{ paper.authors | escape | replace: 'Bin Xia', '<strong>Bin Xia</strong>' }}</div>
-      </li>
-      {% endfor %}
-    </ul>
-  </details>
-  {% endfor %}
-</div>

@@ -108,37 +108,31 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
-/* Keep venue labels clear of the examples in recent paper figures. */
-.recent-paper .badge {
-    display: inline-block;
-    position: static;
-    margin: 0 0 .6em;
-    padding: .15em .7em;
+/* Apply the same figure and venue treatment to all publications. */
+.paper-box-image > div {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
 }
 
-.recent-paper .paper-box-image img {
+.paper-box .paper-box-image img {
+    display: block;
     width: 100%;
     height: auto;
-    box-shadow: 0 1px 5px rgba(0, 0, 0, .14);
 }
 
-.recent-paper .paper-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .2em .65em;
-    font-weight: bold;
-    margin-bottom: 0;
+.paper-box .badge {
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: .1em .7em;
+    transform: translate(-.35em, -65%);
 }
 
 @media (max-width: 499px) {
-    .recent-paper .paper-box-image {
+    .paper-box .paper-box-image {
         margin-top: 1em;
     }
-}
-
-#more-papers {
-    padding-top: 3em;
-    margin-top: -3em;
 }
 
 /* The theme offsets headings upward over the preceding element. */
@@ -147,23 +141,8 @@ h1:before, .anchor:before {
     z-index: 1;
 }
 
-.paper-list {
-    border-bottom: 1px solid #efefef;
-    padding: .9em 0;
-}
-
-.paper-list summary,
 .earlier-news summary {
     cursor: pointer;
     font-weight: bold;
     color: #00369f;
-}
-
-.paper-list li {
-    margin: 1em 0;
-}
-
-.paper-authors {
-    margin-top: .25em;
-    font-size: .9em;
 }

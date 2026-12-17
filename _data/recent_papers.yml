@@ -1,174 +1,33 @@
-featured:
-  - title: "DreamOmni2: Multimodal Instruction-based Generation and Editing"
-    venue: CVPR 2026 Highlight
-    authors: Bin Xia, Bohao Peng, Yuechen Zhang, Junjia Huang, Jiyang Liu, Jingyao Li, Haoru Tan, Sitong Wu, Chengyao Wang, Yitong Wang, Bei Yu, Jiaya Jia
-    image: dreamomni2.jpg
-    alt: "DreamOmni2 combines reference images and text to generate and edit scenes."
-    paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html
-    project: https://pbihao.github.io/projects/DreamOmni2/index.html
-    code: https://github.com/JIA-Lab-research/DreamOmni2
-    model: https://huggingface.co/xiabs/DreamOmni2
+- title: "DreamOmni2: Multimodal Instruction-based Generation and Editing"
+  venue: CVPR 2026 Highlight
+  authors: Bin Xia, Bohao Peng, Yuechen Zhang, Junjia Huang, Jiyang Liu, Jingyao Li, Haoru Tan, Sitong Wu, Chengyao Wang, Yitong Wang, Bei Yu, Jiaya Jia
+  image: dreamomni2.jpg
+  alt: "DreamOmni2 combines reference images and text to generate and edit scenes."
+  paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html
+  project: https://pbihao.github.io/projects/DreamOmni2/index.html
+  code: https://github.com/JIA-Lab-research/DreamOmni2
+  model: https://huggingface.co/xiabs/DreamOmni2
 
-  - title: "DreamOmni3: Scribble-based Editing and Generation"
-    venue: arXiv 2025
-    authors: Bin Xia, Bohao Peng, Jiyang Liu, Sitong Wu, Jingyao Li, Junjia Huang, Xu Zhao, Yitong Wang, Ruihang Chu, Bei Yu, Jiaya Jia
-    image: dreamomni3.jpg
-    alt: "Before-and-after examples of edits guided by sketches and colored marks."
-    paper: https://arxiv.org/abs/2512.22525
-    project: https://zj-binxia.github.io/DreamOmni3-projectpage/
-    benchmark: https://huggingface.co/datasets/xiabs/DreamOmni3Bench
+- title: "DreamOmni3: Scribble-based Editing and Generation"
+  venue: arXiv 2025
+  authors: Bin Xia, Bohao Peng, Jiyang Liu, Sitong Wu, Jingyao Li, Junjia Huang, Xu Zhao, Yitong Wang, Ruihang Chu, Bei Yu, Jiaya Jia
+  image: dreamomni3.jpg
+  alt: "Before-and-after examples of edits guided by sketches and colored marks."
+  paper: https://arxiv.org/abs/2512.22525
+  project: https://zj-binxia.github.io/DreamOmni3-projectpage/
+  benchmark: https://huggingface.co/datasets/xiabs/DreamOmni3Bench
 
-  - title: "DreamVE: Unified Instruction-based Image and Video Editing"
-    venue: arXiv 2025
-    authors: Bin Xia, Jiyang Liu, Yuechen Zhang, Bohao Peng, Ruihang Chu, Yitong Wang, Xinglong Wu, Bei Yu, Jiaya Jia
-    image: dreamve.jpg
-    alt: "DreamVE edits individual images and applies consistent changes across video frames."
-    paper: https://arxiv.org/abs/2508.06080
+- title: "DreamVE: Unified Instruction-based Image and Video Editing"
+  venue: arXiv 2025
+  authors: Bin Xia, Jiyang Liu, Yuechen Zhang, Bohao Peng, Ruihang Chu, Yitong Wang, Xinglong Wu, Bei Yu, Jiaya Jia
+  image: dreamve.jpg
+  alt: "DreamVE edits individual images and applies consistent changes across video frames."
+  paper: https://arxiv.org/abs/2508.06080
 
-  - title: "DreamOmni: Unified Image Generation and Editing"
-    venue: CVPR 2025
-    authors: Bin Xia, Yuechen Zhang, Jingyao Li, Chengyao Wang, Yitong Wang, Xinglong Wu, Bei Yu, Jiaya Jia
-    image: dreamomni.jpg
-    alt: "Examples of text-to-image generation, subject-driven generation, inpainting and editing."
-    paper: https://openaccess.thecvf.com/content/CVPR2025/html/Xia_DreamOmni_Unified_Image_Generation_and_Editing_CVPR_2025_paper.html
-    project: https://zj-binxia.github.io/DreamOmni-ProjectPage/
-
-groups:
-  - label: More publications in 2026
-    papers:
-      - title: "Fast-RL: Accelerating Reinforcement Learning for LongCoT Reasoning Models"
-        venue: NeurIPS
-        authors: Sitong Wu, Haoru Tan, Bin Xia, Bei Yu, Xiaojuan Qi, Jiaya Jia
-        paper: https://neurips.cc/virtual/2026/poster/148369
-
-      - title: "MGM-Omni: Scaling Omni LLMs to Personalized Long-Horizon Speech"
-        venue: ECCV
-        authors: Chengyao Wang, Zhisheng Zhong, Bohao Peng, Senqiao Yang, Yuqi Liu, Haokun Gui, Bin Xia, Jingyao Li, Bei Yu, Jiaya Jia
-        paper: https://arxiv.org/abs/2509.25131
-        code: https://github.com/JIA-Lab-research/MGM-Omni
-
-      - title: "Reflect-R1: Evidence-Driven Reflection for Self-Correction in Long Video Understanding"
-        venue: ECCV
-        authors: Shuimu Chen, Yuteng Chen, Yuanshen Guan, Zebang Cheng, Zeyu Zhang, Shengqian Qin, Bin Xia, Jiaran Li, Wenming Yang, Fei Ma
-        paper: https://arxiv.org/abs/2606.27922
-
-      - title: "Divide and Conquer: Decoupled Representation Alignment for Multimodal World Models"
-        venue: ECCV
-        authors: Junyuan Xiao, Dingkang Liang, Xin Zhou, Yixuan Ye, Tongtong Su, Guangmo Yi, Bin Xia, Qiang Lyu, Shurui Shi, Jun Huang, Jianlou Si, Wenming Yang
-        paper: https://arxiv.org/abs/2605.01896
-
-      - title: "Beyond Majority Voting: Self-Reflective Test-Time Reinforcement Learning for LLM Reasoning"
-        venue: ICML
-        authors: Sitong Wu, Haoru Tan, Xichen Zhang, Bin Xia, Shaofeng Zhang, Xiaojuan Qi, Bei Yu, Jiaya Jia
-        paper: https://proceedings.mlr.press/v306/wu26az.html
-
-      - title: "TRAC: Teacher-Guided Token Reward with Adaptive Calibration for Robust Policy Optimization"
-        venue: ACL
-        authors: Sitong Wu, Haoru Tan, Xichen Zhang, Bin Xia, Wenhu Zhang, Xiaojuan Qi, Bei Yu, Jiaya Jia
-        paper: https://aclanthology.org/2026.acl-long.2210/
-
-      - title: "DreamShot: Personalized Storyboard Synthesis with Video Diffusion Prior"
-        venue: CVPR Highlight
-        authors: Junjia Huang, Binbin Yang, Pengxiang Yan, Jiyang Liu, Bin Xia, Zhao Wang, Yitong Wang, Liang Lin, Guanbin Li
-        paper: https://openaccess.thecvf.com/content/CVPR2026/html/Huang_DreamShot_Personalized_Storyboard_Synthesis_with_Video_Diffusion_Prior_CVPR_2026_paper.html
-
-      - title: "UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation"
-        venue: CVPR
-        authors: Jiehui Huang, Yuechen Zhang, Xu He, Yuan Gao, Zhi Cen, Bin Xia, Yan Zhou, Xin Tao, Pengfei Wan, Jiaya Jia
-        paper: https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UnityVideo_Unified_Multi-Modal_Multi-Task_Learning_for_Enhancing_World-Aware_Video_Generation_CVPR_2026_paper.html
-
-      - title: "Unlocking Token Rewards via Training-Free Reward Attribution"
-        venue: CVPR
-        authors: Sitong Wu, Haoru Tan, Bin Xia, Xichen Zhang, Jingyao Li, Shaofeng Zhang, Xiaojuan Qi, Bei Yu, Jiaya Jia
-        paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlocking_Token_Rewards_via_Training-Free_Reward_Attribution_CVPR_2026_paper.html
-
-      - title: "Fast Data Mixture Optimization via Gradient Descent"
-        venue: ICLR
-        authors: Haoru Tan, Sitong Wu, Yanfeng Chen, Jun Xia, Ruobing Xie, Bin Xia, Samm Sun, Xiaojuan Qi
-        paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/01d845baaa31b1043e5f280592d57dc4-Abstract-Conference.html
-
-  - label: More publications in 2025
-    papers:
-      - title: "Wan-Move: Motion-controllable Video Generation via Latent Trajectory Guidance"
-        venue: NeurIPS
-        authors: Ruihang Chu, Yefei He, Zhekai Chen, Shiwei Zhang, Xiaogang Xu, Bin Xia, Dingdong Wang, Hongwei Yi, Xihui Liu, Hengshuang Zhao, Yu Liu, Yingya Zhang, Yujiu Yang
-        paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/00b67df24009747e8bbed4c2c6f9c825-Abstract-Conference.html
-        project: https://wan-move.github.io/
-        code: https://github.com/ali-vilab/Wan-Move
-
-      - title: "Training-Free Efficient Video Generation via Dynamic Token Carving"
-        venue: NeurIPS
-        authors: Yuechen Zhang, Jinbo Xing, Bin Xia, Shaoteng Liu, Bohao Peng, Xin Tao, Pengfei Wan, Eric Lo, Jiaya Jia
-        paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/75b2a6632ab7b9196e9cb93750986e45-Abstract-Conference.html
-        project: https://julianjuaner.github.io/projects/jenga/index.html
-        code: https://github.com/JIA-Lab-research/Jenga
-
-      - title: "MagicMirror: ID-Preserved Video Generation in Video Diffusion Transformers"
-        venue: ICCV
-        authors: Yuechen Zhang, Yaoyang Liu, Bin Xia, Bohao Peng, Zexin Yan, Eric Lo, Jiaya Jia
-        paper: https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_MagicMirror_ID-Preserved_Video_Generation_in_Video_Diffusion_Transformers_ICCV_2025_paper.html
-        project: https://julianjuaner.github.io/projects/MagicMirror/index.html
-        code: https://github.com/JIA-Lab-research/MagicMirror
-
-      - title: "GRADEO: Towards Human-Like Evaluation for Text-to-Video Generation via Multi-Step Reasoning"
-        venue: ICML
-        authors: Zhun Mou, Bin Xia, Zhengchao Huang, Wenming Yang, Jiaya Jia
-        paper: https://proceedings.mlr.press/v267/mou25a.html
-
-      - title: "VmambaIR: Visual State Space Model for Image Restoration"
-        venue: IEEE TCSVT
-        authors: Yuan Shi, Bin Xia, Xiaoyu Jin, Xing Wang, Tianyu Zhao, Xin Xia, Xuefeng Xiao, Wenming Yang
-        paper: https://arxiv.org/abs/2403.11423
-        code: https://github.com/AlphacatPlus/VmambaIR
-
-      - title: "GaussianSR: High Fidelity 2D Gaussian Splatting for Arbitrary-Scale Image Super-Resolution"
-        venue: AAAI
-        authors: Jintong Hu, Bin Xia, Bin Chen, Wenming Yang, Lei Zhang
-        paper: https://arxiv.org/abs/2407.18046
-        code: https://github.com/tljxyys/GaussianSR
-
-  - label: More preprints
-    papers:
-      - title: "WorldLine: Action-Driven Visual Simulation for Robotic Manipulation"
-        venue: arXiv 2026
-        authors: Shenghe Zheng, Wenbo Li, Jiyao Zhang, Bin Xia, Haoyang Huang, Nan Duan, Jiaya Jia
-        paper: https://arxiv.org/abs/2609.38059
-        project: https://zhengsh123.github.io/WorldLine/
-
-      - title: "LoTA-N2N: Local Trace Adaptation for Zero-Shot Self-Supervised Image Denoising"
-        venue: arXiv 2026
-        authors: Jintong Hu, Bin Xia, Junlin Liu, Jiayue Liu, Wenming Yang
-        paper: https://arxiv.org/abs/2607.24135
-
-      - title: "UnityShots: Memory-Driven Multi-Shot Audio-Video Generation with Boundary-Aware Gating"
-        venue: arXiv 2026
-        authors: Jiehui Huang, Yuechen Zhang, Bin Xia, Jiahao Wang, Xu He, Zhenchao Tang, Meng Chu, Xin Tao, Pengfei Wan, Jiaya Jia
-        paper: https://arxiv.org/abs/2606.21661
-        project: https://jackailab.github.io/Projects/UnityShots/
-
-      - title: "AVBench: Human-Aligned and Automated Evaluation Benchmark for Audio-Video Generative Models"
-        venue: arXiv 2026
-        authors: Jialiang Yang, Bin Xia, Ruihang Chu, Dingdong Wang, Wanke Xia, Zhun Mou, Tianyang Zhong, Yiting Zhao, Wenming Yang
-        paper: https://arxiv.org/abs/2605.24652
-        project: https://yajialiang.github.io/AVBench-site/
-
-      - title: "MoZoo: Unleashing Video Diffusion Power in Animal Fur and Muscle Simulation"
-        venue: arXiv 2026
-        authors: Dongxia Liu, Jie Ma, Xiaochen Yang, Jiancheng Zhang, Bin Xia, Zhehan Kan, Nisha Huang, Jun Liang, Wenming Yang, Jin Li
-        paper: https://arxiv.org/abs/2605.13857
-        project: https://dongxialiu15.github.io/MoZoo/
-
-      - title: "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond"
-        venue: arXiv 2026
-        authors: Meng Chu, Xuan Billy Zhang, Kevin Qinghong Lin, …, Bin Xia, …, Jiaya Jia
-        paper: https://arxiv.org/abs/2604.22748
-
-      - title: "DART: Difficulty-Adaptive Reasoning Truncation for Efficient Large Language Models"
-        venue: arXiv 2025
-        authors: Ruofan Zhang, Bin Xia, Zhen Cheng, Cairen Jian, Minglun Yang, Ngai Wong, Yuan Cheng
-        paper: https://arxiv.org/abs/2511.01170
-
-      - title: "DiffStereo: High-Frequency Aware Diffusion Model for Stereo Image Restoration"
-        venue: arXiv 2025
-        authors: Huiyun Cao, Yuan Shi, Bin Xia, Xiaoyu Jin, Wenming Yang
-        paper: https://arxiv.org/abs/2501.10325
+- title: "DreamOmni: Unified Image Generation and Editing"
+  venue: CVPR 2025
+  authors: Bin Xia, Yuechen Zhang, Jingyao Li, Chengyao Wang, Yitong Wang, Xinglong Wu, Bei Yu, Jiaya Jia
+  image: dreamomni.jpg
+  alt: "Examples of text-to-image generation, subject-driven generation, inpainting and editing."
+  paper: https://openaccess.thecvf.com/content/CVPR2025/html/Xia_DreamOmni_Unified_Image_Generation_and_Editing_CVPR_2025_paper.html
+  project: https://zj-binxia.github.io/DreamOmni-ProjectPage/
