@@ -29,7 +29,7 @@ My research focuses on generative models and large language models, particularly
 - **2026.09** 1 paper was accepted at NeurIPS 2026.
 - **2026.06** 3 papers were accepted at ECCV 2026.
 - **2026.04** 1 paper was accepted at ICML 2026 and 1 at ACL 2026.
-- **2026.02** CVPR 2026 accepted 4 of our papers. [DreamOmni2](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html) was one of our 2 **Highlights**.
+- **2026.02** 4 papers were accepted at CVPR 2026 — [DreamOmni2](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html) (**Highlight**), [DreamShot](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_DreamShot_Personalized_Storyboard_Synthesis_with_Video_Diffusion_Prior_CVPR_2026_paper.html) (**Highlight**), [UnityVideo](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UnityVideo_Unified_Multi-Modal_Multi-Task_Learning_for_Enhancing_World-Aware_Video_Generation_CVPR_2026_paper.html), and [P2T](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlocking_Token_Rewards_via_Training-Free_Reward_Attribution_CVPR_2026_paper.html).
 - **2026.01** 1 paper was accepted at ICLR 2026.
 - **2025.11** We introduced [DreamOmni3](https://arxiv.org/abs/2512.22525) for scribble-based image editing and generation. [Project page](https://zj-binxia.github.io/DreamOmni3-projectpage/) · [Benchmark](https://huggingface.co/datasets/xiabs/DreamOmni3Bench)
 - **2025.10** We released [DreamOmni2](https://github.com/JIA-Lab-research/DreamOmni2) for multimodal image editing and generation.
